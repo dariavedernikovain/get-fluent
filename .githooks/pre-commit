@@ -1,0 +1,33 @@
+#!/bin/bash
+# Privacy guard: refuses a commit whose staged files could publish private material
+# (names, private data folders, personal paths, private links, secrets).
+set -euo pipefail
+. "$(dirname "$0")/guard-lib.sh"
+load_patterns
+
+fail=0
+
+# 1. Paths: a private data folder must never be added, even if its files look harmless.
+if git diff --cached --name-only --diff-filter=ACMR | grep -i -E -f "$PATTERNS"; then
+  echo "privacy guard: a staged path above matches a private pattern." >&2
+  fail=1
+fi
+
+# 2. Contents of every text file as it is staged.
+if git grep --cached -I -n -i -E -f "$PATTERNS" -- .; then
+  echo "privacy guard: the staged lines above match a private pattern." >&2
+  fail=1
+fi
+
+# 3. Binary files (images, PDFs) cannot be read by step 2: a screenshot can show a
+#    name in its pixels. Look at them first, then commit with ALLOW_BINARY=1.
+binaries="$(git diff --cached --numstat --diff-filter=ACMR | awk -F'\t' '$1 == "-" { print $3 }')"
+if [ -n "$binaries" ] && [ "${ALLOW_BINARY:-0}" != "1" ]; then
+  echo "$binaries"
+  echo "privacy guard: binary files above cannot be scanned. Check them by eye, then commit with ALLOW_BINARY=1." >&2
+  fail=1
+fi
+
+if [ "$fail" -ne 0 ]; then
+  exit 1
+fi

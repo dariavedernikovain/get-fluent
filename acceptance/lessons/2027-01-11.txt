@@ -1,0 +1,27 @@
+[00:00:04] Tutor: ¡Hola, Sam! ¿Qué tal el fin de semana?
+[00:00:08] Learner: Hola, Lucía. Muy bien, gracias. El sábado pasado voy a Valencia con Pablo.
+[00:00:14] Tutor: El sábado pasado fui. Es pasado y está terminado: fui a Valencia.
+[00:00:19] Learner: Fui a Valencia con Pablo.
+[00:00:22] Tutor: ¿Y qué tal? ¿Fuisteis en coche?
+[00:00:26] Learner: No, en tren. Mi coche es roto desde diciembre.
+[00:00:31] Tutor: Mi coche está roto. Para cómo está una cosa, usamos estar.
+[00:00:36] Learner: Vale. Mi coche está roto.
+[00:00:39] Tutor: ¿Y qué hicisteis en Valencia?
+[00:00:43] Learner: Visitamos a la familia de Pablo. Su madre hizo una paella enorme.
+[00:00:49] Tutor: ¡Muy bien! "Hizo", perfecto. Eso está muy bien dicho.
+[00:00:53] Learner: Gracias. El domingo pasado comemos en casa de sus abuelos.
+[00:00:58] Tutor: Ah, ¡qué bonito! ¿Y los abuelos viven en el centro?
+[00:01:02] Learner: No, viven en un pueblo cerca. Después de comer estuvimos tres horas en la mesa, hablando.
+[00:01:09] Tutor: Eso tiene un nombre en español: la sobremesa. La sobremesa es el tiempo después de comer, cuando la familia se queda en la mesa y habla.
+[00:01:18] Learner: La sobremesa. Me gusta.
+[00:01:20] Tutor: Es muy típico. ¿Y de qué hablasteis en la sobremesa?
+[00:01:24] Learner: De fútbol, y Pablo dice su madre cocina mejor que su abuela.
+[00:01:30] Tutor: ¡Uy, eso es peligroso en una familia!
+[00:01:33] Learner: Sí, sí. Su abuela no está contenta.
+[00:01:36] Tutor: Me imagino. ¿Y volvisteis el domingo por la noche?
+[00:01:40] Learner: Sí, volvimos en el último tren.
+[00:01:43] Tutor: Muy bien. Ahora cuéntame: ¿qué vas a hacer esta semana?
+[00:01:47] Learner: Esta semana trabajo mucho, pero el viernes quiero cocinar algo valenciano.
+[00:01:53] Tutor: Muy buena idea. La próxima clase me cuentas qué cocinas.
+[00:01:57] Learner: Vale. Hasta el miércoles, Lucía.
+[00:02:00] Tutor: Hasta el miércoles, Sam.

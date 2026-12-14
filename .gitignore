@@ -1,0 +1,5 @@
+.DS_Store
+data/
+lessons/*
+!lessons/README.md
+TODO.md

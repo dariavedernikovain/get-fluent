@@ -1,0 +1,8 @@
+[00:00:05] Learner: Hola, Lucía. Sí, te oigo bien.
+[00:00:12] Learner: Hoy estoy un poco cansado, pero bien.
+[00:00:20] Learner: Anoche vamos al cine con Pablo.
+[00:00:31] Learner: Ah, vale, fuimos. Fuimos al cine.
+[00:00:40] Learner: Una película española, muy divertida.
+[00:00:52] Learner: No, la película es muy larga, tres horas.
+[00:01:05] Learner: Sí, la próxima vez vamos a ver una más corta.
+[00:01:15] Learner: Vale, hasta el lunes.

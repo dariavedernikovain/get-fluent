@@ -1,0 +1,10 @@
+#!/bin/bash
+# Privacy guard for the commit message itself (comment lines are ignored).
+set -euo pipefail
+. "$(dirname "$0")/guard-lib.sh"
+load_patterns
+
+if grep -v '^#' "$1" | grep -n -i -E -f "$PATTERNS"; then
+  echo "privacy guard: the commit message matches a private pattern." >&2
+  exit 1
+fi

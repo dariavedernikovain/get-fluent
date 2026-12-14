@@ -1,0 +1,9 @@
+[00:00:03] Learner: Hi Marta, can you hear me?
+[00:00:06] Tutor: Yes, loud and clear. Shall we go through the delivery plan?
+[00:00:10] Learner: Sure. The first batch leaves the warehouse on Tuesday.
+[00:00:15] Tutor: And the second one?
+[00:00:18] Learner: Thursday, if the supplier confirms by Monday.
+[00:00:23] Tutor: I'll chase them tomorrow. Anything else for the agenda?
+[00:00:28] Learner: Just the budget for March. I'll send the numbers tonight.
+[00:00:33] Tutor: Great. Gracias, Sam, talk soon.
+[00:00:36] Learner: Thanks, bye.
