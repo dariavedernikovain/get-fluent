@@ -37,6 +37,11 @@ use them in a sentence.
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/lesson-path-dark.svg">
+  <img src="diagrams/lesson-path.svg" alt="How a lesson becomes practice: the lesson's transcript goes to your agent's daily run, which makes cards, sorts slips into places in a wiki, writes and checks tasks, and lets the teacher build today's rounds. The day plan goes to the practice page, your answers and reports are saved and come back to the next run, and you get a report of each run.">
+</picture>
+
 - **Lessons become cards.** The agent reads each transcript and records every correction, every
   word taught, and clear slips the tutor let pass. Code checks that every quote really is in the
   transcript.
@@ -127,6 +132,7 @@ not to do, why not just ask a chatbot, and all sources: [docs/research.md](docs/
 | `profiles/`, `grader-cases/` | everything that depends on the language; English and Spanish so far |
 | `acceptance/` | invented lessons and answers to test a build end to end |
 | `docs/` | decisions, research, what is not in the spec, privacy and consent, how it was built |
+| `diagrams/` | the diagram on this page, in a light and a dark version |
 | `CONTRIBUTING.md`, `.githooks/` | rules for changing the spec, and a privacy guard |
 
 ## Who made this
